@@ -1,0 +1,7 @@
+{
+  "name": "nfinnite-continuum",
+  "version": "0.0.1",
+  "private": true,
+  "description": "NFinnite Continuum — One Infrastructure. Infinite Possibilities. One Continuous Universe.",
+  "workspaces": ["apps/*", "packages/*"]
+}

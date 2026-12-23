@@ -1,0 +1,6 @@
+{
+  "name": "@nfinnite/sentinel",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Identity, trust and authorization"
+}

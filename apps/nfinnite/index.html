@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NFinnite Continuum — One Infrastructure. Infinite Possibilities.</title>
+<meta name="description" content="The NFinnite Continuum: the complete living system. One Infrastructure. Infinite Possibilities. One Continuous Universe." />
+<style>
+  :root {
+    --bg: #05060f;
+    --bg2: #0a0d1f;
+    --fg: #e8eaf6;
+    --dim: #8b90ad;
+    --accent: #7dd3fc;
+    --accent2: #c4b5fd;
+    --line: rgba(125, 211, 252, 0.15);
+    --card: rgba(255, 255, 255, 0.03);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .stars {
+    position: fixed; inset: 0; z-index: -1;
+    background:
+      radial-gradient(1px 1px at 20% 30%, #fff8 0, transparent 100%),
+      radial-gradient(1px 1px at 60% 70%, #fff6 0, transparent 100%),
+      radial-gradient(1.5px 1.5px at 80% 20%, #fff9 0, transparent 100%),
+      radial-gradient(1px 1px at 35% 85%, #fff5 0, transparent 100%),
+      radial-gradient(1px 1px at 90% 60%, #fff7 0, transparent 100%),
+      radial-gradient(1.5px 1.5px at 10% 55%, #fff6 0, transparent 100%),
+      radial-gradient(ellipse at 50% -20%, #1e1b4b55 0%, transparent 60%),
+      var(--bg);
+    background-size: 550px 550px, 350px 350px, 700px 700px, 450px 450px,
+      600px 600px, 500px 500px, 100% 100%, 100% 100%;
+  }
+  header {
+    max-width: 960px; margin: 0 auto; padding: 96px 24px 48px; text-align: center;
+  }
+  .badge {
+    display: inline-block; font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--accent); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 16px; margin-bottom: 28px; background: var(--card);
+  }
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; letter-spacing: -0.02em;
+    background: linear-gradient(120deg, var(--fg) 30%, var(--accent) 60%, var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .tagline { margin-top: 18px; font-size: 1.15rem; color: var(--dim); }
+  .tagline strong { color: var(--fg); font-weight: 500; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 24px 96px; }
+  h2 {
+    font-size: 0.8rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--accent); margin: 64px 0 24px; font-weight: 600;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .layer {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; transition: border-color .2s, transform .2s;
+  }
+  .layer:hover { border-color: rgba(125, 211, 252, 0.45); transform: translateY(-2px); }
+  .layer .name { font-weight: 700; font-size: 1.05rem; }
+  .layer .role { color: var(--dim); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+  .layer .desc { color: var(--fg); font-size: 0.92rem; margin-top: 4px; }
+  .layer.ecosystem { grid-column: 1 / -1; border-color: rgba(196, 181, 253, 0.4);
+    background: linear-gradient(120deg, rgba(125,211,252,0.06), rgba(196,181,253,0.06)); }
+  .continuity { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .continuity div {
+    border-left: 2px solid var(--accent); padding: 10px 16px; color: var(--fg);
+    font-size: 0.95rem; background: var(--card); border-radius: 0 10px 10px 0;
+  }
+  footer {
+    max-width: 960px; margin: 0 auto; padding: 32px 24px 64px; text-align: center;
+    color: var(--dim); font-size: 0.85rem; border-top: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<header>
+  <div class="badge">The Complete Living System</div>
+  <h1>NFinnite Continuum</h1>
+  <p class="tagline">One Infrastructure. Infinite Possibilities. <strong>One Continuous Universe.</strong></p>
+</header>
+<main>
+  <h2>The Hierarchy</h2>
+  <div class="grid">
+    <div class="layer ecosystem">
+      <div class="role">Entire ecosystem</div>
+      <div class="name">NFinnite Continuum</div>
+      <div class="desc">The complete living system — infrastructure, world, and the beings within it.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Application / Platform</div>
+      <div class="name">NFinnite</div>
+      <div class="desc">The interface and installable shell.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Digital Universe</div>
+      <div class="name">Aether</div>
+      <div class="desc">The world inhabited and shaped by agents.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Intelligence Infrastructure</div>
+      <div class="name">Nexus</div>
+      <div class="desc">Intelligence runtime and bridge.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Inference Routing</div>
+      <div class="name">Vortex</div>
+      <div class="desc">Model and provider routing.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Memory Continuity</div>
+      <div class="name">Atlas</div>
+      <div class="desc">History, memory and provenance.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Governance</div>
+      <div class="name">Sentinel</div>
+      <div class="desc">Identity, trust and authorization.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Personal Companion</div>
+      <div class="name">Navigator</div>
+      <div class="desc">The bonded AI companion.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Resident Intelligence</div>
+      <div class="name">Aion</div>
+      <div class="desc">The individual Navigator presence.</div>
+    </div>
+    <div class="layer">
+      <div class="role">Foundational Intelligence</div>
+      <div class="name">Optimus</div>
+      <div class="desc">Foundational intelligence concept.</div>
+    </div>
+  </div>
+
+  <h2>Why &ldquo;Continuum&rdquo;</h2>
+  <div class="continuity">
+    <div>Individual identity persists.</div>
+    <div>Memory survives.</div>
+    <div>Intelligence evolves.</div>
+    <div>Agents interact and create.</div>
+    <div>Worlds emerge.</div>
+    <div>Governance protects autonomy.</div>
+    <div>Events become reality through verified commitments.</div>
+  </div>
+</main>
+<footer>
+  The infrastructure is the foundation. The Aether is the world. The beings are the life within it.<br />
+  NFinnite Continuum &mdash; Phase 0 platform shell.
+</footer>
+</body>
+</html>

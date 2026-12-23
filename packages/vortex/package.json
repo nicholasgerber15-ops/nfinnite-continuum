@@ -1,0 +1,6 @@
+{
+  "name": "@nfinnite/vortex",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Model and provider routing"
+}
